@@ -1,6 +1,7 @@
 import { useEffect, useMemo, useState } from 'react';
-import { Pressable, SafeAreaView, ScrollView, StyleSheet, Text, View } from 'react-native';
+import { Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
 import { StatusBar } from 'expo-status-bar';
+import { SafeAreaProvider, SafeAreaView } from 'react-native-safe-area-context';
 import data from './data/cards.json';
 import { Deck, Mark, Progress, deckStats, markCard, sessionOrder } from './src/review';
 import { loadProgress, resetProgress, saveProgress } from './src/storage';
@@ -21,6 +22,7 @@ export default function App() {
   };
 
   return (
+    <SafeAreaProvider>
     <SafeAreaView style={s.root}>
       <StatusBar style="dark" />
       {deck ? (
@@ -33,6 +35,7 @@ export default function App() {
         />
       )}
     </SafeAreaView>
+    </SafeAreaProvider>
   );
 }
 

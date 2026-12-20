@@ -1,0 +1,22 @@
+{
+  "decks": [
+    { "id": "ai", "title": "Inteligencia Artificial", "cards": [
+      { "id": "ai-1", "q": "¿Qué es un modelo de lenguaje (LLM)?", "a": "Un modelo entrenado con mucho texto para predecir la siguiente palabra (token) y así generar texto." },
+      { "id": "ai-2", "q": "¿Qué es un token?", "a": "Un pedazo de texto (palabra o parte de palabra) que el modelo procesa como unidad." },
+      { "id": "ai-3", "q": "¿Qué es RAG?", "a": "Retrieval-Augmented Generation: buscar documentos relevantes y dárselos al modelo antes de responder." },
+      { "id": "ai-4", "q": "¿Qué es el sobreajuste (overfitting)?", "a": "Cuando un modelo memoriza los datos de entrenamiento y generaliza mal a datos nuevos." }
+    ]},
+    { "id": "cloud", "title": "Cloud", "cards": [
+      { "id": "cloud-1", "q": "¿Qué es una región en la nube?", "a": "Una zona geográfica donde el proveedor tiene centros de datos." },
+      { "id": "cloud-2", "q": "IaaS, PaaS y SaaS: ¿qué gestionas tú en SaaS?", "a": "Solo tus datos y usuarios; el proveedor gestiona la aplicación y la infraestructura." },
+      { "id": "cloud-3", "q": "¿Qué es serverless?", "a": "Ejecutar código sin administrar servidores; pagas por uso y el proveedor escala." },
+      { "id": "cloud-4", "q": "¿Para qué sirve una alerta de presupuesto?", "a": "Para avisarte antes de que el gasto supere un límite que definiste." }
+    ]},
+    { "id": "python", "title": "Python", "cards": [
+      { "id": "py-1", "q": "¿Diferencia entre lista y tupla?", "a": "La lista es mutable; la tupla es inmutable." },
+      { "id": "py-2", "q": "¿Qué hace len([1, 2, 3])?", "a": "Devuelve 3, la cantidad de elementos." },
+      { "id": "py-3", "q": "¿Qué es un diccionario?", "a": "Una colección de pares clave-valor, por ejemplo {\"nombre\": \"Ana\"}." },
+      { "id": "py-4", "q": "¿Para qué sirve un entorno virtual?", "a": "Para aislar las dependencias de cada proyecto." }
+    ]}
+  ]
+}
